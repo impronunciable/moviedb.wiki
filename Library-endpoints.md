@@ -76,6 +76,7 @@ This is a list of supported methods by the library:
 |miscTopRatedMovies|movie/top_rated|GET|
 |miscChangedMovies|movie/changes|GET|
 |miscChangedPeople|person/changes|GET|
+|miscChangedTvs|tv/changes|GET|
 |miscTopRatedTvs|tv/top_rated|GET|
 |miscPopularTvs|tv/popular|GET|
 |requestToken|authentication/token/new|POST|
