@@ -40,6 +40,7 @@ This is a list of supported methods by the library:
 |tvTranslations|tv/:id/translations|GET|
 |tvSeasonInfo|tv/:id/season/:season_number|GET|
 |tvSeasonCredits|tv/:id/season/:season_number/credits|GET|
+|tvSeasonVideos|tv/:id/season/:season_number/videos|GET|
 |tvSeasonExternalIds|tv/:id/season/:season_number/external_ids|GET|
 |tvSeasonImages|tv/:id/season/:season_number/images|GET|
 |tvEpisodeInfo|tv/:id/season/:season_number/episode/:episode_number|GET|
