@@ -50,7 +50,7 @@ This is a list of supported methods by the library:
 |tvOnTheAir|tv/on_the_air|GET|
 |tvAiringToday|tv/airing_today|GET|
 |personInfo|person/:id|GET|
-|personCredits|person/:id/credits|GET|
+|personMovieCredits|person/:id/credits|GET|
 |personCombinedCredits|person/:id/combined_credits|GET|
 |personImages|person/:id/images|GET|
 |personChanges|person/:id/changes|GET|
