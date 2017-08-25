@@ -49,6 +49,7 @@ This is a list of supported methods by the library:
 |tvEpisodeImages|tv/:id/season/:season_number/episode/:episode_number/images|GET|
 |tvOnTheAir|tv/on_the_air|GET|
 |tvAiringToday|tv/airing_today|GET|
+|tvChanges|tv/:id/changes|GET|
 |personInfo|person/:id|GET|
 |personMovieCredits|person/:id/credits|GET|
 |personCombinedCredits|person/:id/combined_credits|GET|
